@@ -1,0 +1,14 @@
+input::placeholder {
+  font-style: italic;
+  color: #6c757d;
+}
+
+button {
+  font-weight: 500;
+}
+
+h5 {
+  font-weight: 600;
+  color: #343a40;
+}
+
